@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Obscura browser",
+    "description": "Makes Obscura the preferred browser for DSH agents: launches it as MCP server obscura at profile load and tells agents to use its tools before dsh-browser or browser-skill. Requires Obscura 0.2.7+ with Scoop's obscura shim; runs with --allow-private-network (localhost/private-network access, see README). Turn the bundle off to stop the server and remove the rule."
+  }
+}

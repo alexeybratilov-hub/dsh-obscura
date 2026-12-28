@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Браузер Obscura",
+    "description": "Делает Obscura основным браузером агентов DSH: при загрузке профиля запускает её как MCP-сервер obscura и велит агенту использовать её инструменты раньше dsh-browser и browser-skill. Требуется Obscura 0.2.7+ и scoop-shim obscura; запуск с --allow-private-network (доступ к localhost и приватным сетям, подробности в README). Выключите bundle, чтобы остановить сервер и убрать правило."
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "name": "dsh-obscura",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Starts Obscura as an MCP browser server and makes its tools the default for browser tasks.",
+  "type": "module",
+  "engines": {
+    "dsh": "^0.4.0-rc.1"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/en.json",
+    "locale/ru.json",
+    "icon.svg",
+    "README.md",
+    "INSTALL.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/alexeybratilov-hub/dsh-obscura.git"
+  },
+  "homepage": "https://github.com/alexeybratilov-hub/dsh-obscura#readme",
+  "bugs": {
+    "url": "https://github.com/alexeybratilov-hub/dsh-obscura/issues"
+  }
+}

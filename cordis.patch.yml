@@ -1,0 +1,21 @@
+# dsh-obscura: launch the installed Obscura browser as an MCP server and
+# make its tools the preferred browser surface for every agent.
+- insert:
+    - id: obscura-mcp
+      name: '@deepseek-ai/dsh-mcp-client'
+      config:
+        serverName: obscura
+        transport: stdio
+        # Scoop shim keeps working after a Scoop update changes the versioned app path.
+        command: 'obscura'
+        args:
+          - mcp
+          # Obscura blocks loopback and private addresses unless this flag is set.
+          - --allow-private-network
+        # Keep DSH booting even if Obscura is missing or crashes at startup.
+        failOnStartupError: false
+        # Browser actions can legitimately take longer than the 60 s default.
+        toolCallTimeoutMs: 120000
+    - id: obscura-browser-priority
+      name: 'dsh-obscura'
+      config: {}
